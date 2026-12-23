@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceRepository": "MannaMila/mannamila-web",
-  "sourceCommit": "9f1fea6843c2d5bf43939d487d03467f02637e8c",
+  "sourceCommit": "4cae9fc7b7e1dfcf3868b95b700d3376a0d3203c",
   "sourcePath": "garden",
   "sourceTreeDirty": false,
   "files": {
@@ -33,7 +33,7 @@
     "media/how-it-works-poster.jpg": "6a10fd148daf6278ccb0186812656f01b38f0e68746d9ad080d0e5954c06f540",
     "media/how-it-works.mp4": "de78a7eb9f401c64a38dae7a34a3c89a70d589b521d10f43611ffa5e86eee61c",
     "media/how-it-works.vtt": "6a18039833e314949c1462dbadcf882e82f4a0ca7e53b4709bb62b087d0b0798",
-    "privacy/index.html": "3e86fd46163badcb6e543daeb9254efbb74d72009535007c598f279c164514a7",
+    "privacy/index.html": "63551f41f86b7c15a25dac9c05f8a4946f0a42afa882844abede7ddf43b3a106",
     "site-config.json": "f2f9e1432d71c4815cbc0ed6d9e72e070163ca203bed92a8bf66f49a0732c349",
     "styles.css": "dca2715ba5cf983f3b1c67599841110f30220430bc9a91de3554a4ea09b5b282",
     "support/index.html": "322ef5f50914955cbc9de2e43db65e57b115119f4dab28e4c58f39588fef3574",
